@@ -4,5 +4,5 @@ server/.env
 *.sqlite3
 __pycache__/
 .venv/
-release/compile/
-release/dmg-stage/
+release/
+build/icon.iconset/
