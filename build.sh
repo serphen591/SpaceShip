@@ -27,8 +27,8 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
   <key>CFBundleName</key><string>SpaceShip</string>
   <key>CFBundleDisplayName</key><string>SpaceShip</string>
   <key>CFBundlePackageType</key><string>APPL</string>
-  <key>CFBundleShortVersionString</key><string>1.0.1</string>
-  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundleShortVersionString</key><string>1.0.2</string>
+  <key>CFBundleVersion</key><string>3</string>
   <key>LSMinimumSystemVersion</key><string>13.0</string>
   <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
   <key>NSHighResolutionCapable</key><true/>
@@ -47,9 +47,9 @@ ln -s /Applications "$STAGE/Applications"
 cp -R "$APP" "$STAGE/SpaceShip.app"
 cp "$RELEASE/安装说明.txt" "$STAGE/安装说明.txt"
 
-DMG="$RELEASE/SpaceShip-1.0.1-universal.dmg"
+DMG="$RELEASE/SpaceShip-1.0.2-universal.dmg"
 rm -f "$DMG"
-hdiutil create -volname "SpaceShip 1.0.1" -srcfolder "$STAGE" -ov -format UDZO "$DMG"
+hdiutil create -volname "SpaceShip 1.0.2" -srcfolder "$STAGE" -ov -format UDZO "$DMG"
 hdiutil verify "$DMG"
 rm -rf "$STAGE" "$BUILD"
 echo "Created $DMG"

@@ -6,7 +6,7 @@ SpaceShip 是一个独立实现的 macOS AI 工作台原型，包含 AI 对话�
 
 下载主页：<https://serphen591.github.io/SpaceShip/>
 
-打开 `SpaceShip-1.0.0-universal.dmg`，将 SpaceShip 拖入 Applications 文件夹。最低系统版本 macOS 13，支持 Apple silicon 与 Intel。
+打开 `SpaceShip-1.0.2-universal.dmg`，将 SpaceShip 拖入 Applications 文件夹。最低系统版本 macOS 13，支持 Apple silicon 与 Intel。
 
 ## 连接组织模型服务
 
